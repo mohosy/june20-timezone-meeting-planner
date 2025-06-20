@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timezone Meeting Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel controls">
+      <p class="eyebrow">June 20, 2025 Project</p>
+      <h1>Timezone Meeting Planner</h1>
+      <p>Plan one meeting time and instantly compare local times across global team hubs.</p>
+
+      <label>
+        Base Date/Time
+        <input id="baseDateTime" type="datetime-local" />
+      </label>
+
+      <label>
+        Base Hub
+        <select id="baseZone"></select>
+      </label>
+
+      <label>
+        Duration (minutes)
+        <input id="duration" type="range" min="15" max="180" step="15" value="60" />
+        <span id="durationValue">60</span>
+      </label>
+
+      <button id="nowBtn">Use Current Time</button>
+      <p class="note">Offsets are fixed UTC offsets for quick planning.</p>
+    </section>
+
+    <section class="panel results">
+      <h2>Team Schedule View</h2>
+      <div id="meetingWindow" class="meeting-window"></div>
+      <div id="rows" class="rows"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

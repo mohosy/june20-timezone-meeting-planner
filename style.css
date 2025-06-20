@@ -1,0 +1,159 @@
+:root {
+  --bg: #edf3f8;
+  --panel: #ffffff;
+  --line: #c8d4df;
+  --ink: #1e2b39;
+  --muted: #627286;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Work Sans", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 18%, #ffffff, transparent 35%),
+    radial-gradient(circle at 88% 82%, #d9e6f2, transparent 37%),
+    var(--bg);
+}
+
+.layout {
+  width: min(1200px, 96vw);
+  margin: 1rem auto;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 1rem;
+}
+
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--panel);
+  box-shadow: 0 16px 40px rgba(29, 52, 79, 0.1);
+  padding: 1rem;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h1,
+h2 {
+  margin: 0.25rem 0 0.55rem;
+}
+
+.controls p {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+label {
+  display: block;
+  margin: 0.76rem 0;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  margin-top: 0.35rem;
+  border: 1px solid #b8c8d8;
+  border-radius: 9px;
+  padding: 0.55rem;
+  font: inherit;
+}
+
+input[type="range"] {
+  padding: 0;
+}
+
+button {
+  margin-top: 0.4rem;
+  border: 1px solid #9eb4c8;
+  background: #f9fcff;
+  border-radius: 9px;
+  padding: 0.5rem 0.68rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #eff6fc;
+}
+
+.note {
+  margin: 0.7rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.meeting-window {
+  border: 1px solid #bfd0df;
+  border-radius: 10px;
+  background: #f4f9ff;
+  padding: 0.6rem;
+  margin-bottom: 0.8rem;
+}
+
+.rows {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 190px 1fr 120px;
+  align-items: center;
+  gap: 0.6rem;
+  border: 1px solid #d2deea;
+  border-radius: 10px;
+  padding: 0.58rem;
+}
+
+.city {
+  font-weight: 700;
+}
+
+.time {
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.badge {
+  text-align: center;
+  border-radius: 99px;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid transparent;
+  font-size: 0.86rem;
+}
+
+.badge.good {
+  background: #e5f7df;
+  border-color: #a9d49a;
+}
+
+.badge.ok {
+  background: #fff8d8;
+  border-color: #dcc776;
+}
+
+.badge.bad {
+  background: #fde6e2;
+  border-color: #e4a79b;
+}
+
+@media (max-width: 980px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
